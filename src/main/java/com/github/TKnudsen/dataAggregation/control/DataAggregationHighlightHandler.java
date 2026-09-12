@@ -426,13 +426,23 @@ public class DataAggregationHighlightHandler {
 	 * @param objects The objects to highlight
 	 */
 	public void highlight(Collection<IDObject> objects) {
+		if (objects == null || objects.isEmpty()) {
+			// NOT suppressed: this is the only state change happening here, so
+			// listeners must be notified that highlighting ended. Suppressing it
+			// (as the non-empty path below does for its own internal clear, which
+			// is immediately followed by a real highlight) previously swallowed
+			// the event entirely whenever the mouse moved onto empty space within
+			// a still-hovered component (as opposed to leaving it, which fires
+			// its own mouseExited-driven clear) -- leaving every listener (the
+			// item scatterplot, the matrix, the bin graph itself) stuck showing
+			// the last highlight forever.
+			clearAllHighlightings();
+			return;
+		}
+
 		suppressEvents = true;
 		clearAllHighlightings();
 		suppressEvents = false;
-
-		if (objects == null || objects.isEmpty()) {
-			return;
-		}
 
 		List<Aggregation> aggregations = new ArrayList<>();
 		List<Bin> bins = new ArrayList<>();
