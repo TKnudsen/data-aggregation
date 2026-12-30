@@ -6,7 +6,7 @@ import java.util.logging.Logger;
 
 import com.github.TKnudsen.dataAggregation.data.bins.Bin;
 import com.github.TKnudsen.dataAggregation.data.contingencyTable.ContingencyTable;
-import com.github.TKnudsen.statistics.ChiSquare;
+import com.github.TKnudsen.statistics.distributions.ChiSquare;
 
 /**
  * Chi-Square statistical significance measure calculator.
