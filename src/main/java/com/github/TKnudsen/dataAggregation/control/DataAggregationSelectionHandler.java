@@ -7,9 +7,9 @@ import java.util.function.Consumer;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+import com.github.TKnudsen.ComplexDataObject.data.interfaces.IDObject;
 import com.github.TKnudsen.dataAggregation.data.aggregation.Aggregation;
 import com.github.TKnudsen.dataAggregation.data.bins.Bin;
-import com.github.TKnudsen.ComplexDataObject.data.interfaces.IDObject;
 
 import de.javagl.selection.SelectionEvent;
 import de.javagl.selection.SelectionListener;

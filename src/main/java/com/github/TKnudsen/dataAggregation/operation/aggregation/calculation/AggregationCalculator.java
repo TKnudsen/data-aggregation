@@ -6,14 +6,14 @@ import java.util.Objects;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+import com.github.TKnudsen.ComplexDataObject.data.features.Feature;
+import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.Parsers;
+import com.github.TKnudsen.ComplexDataObject.model.tools.StatisticsSupport;
 import com.github.TKnudsen.dataAggregation.data.aggregation.Aggregation;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationCharacterization;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.DiscreteNumericAggregationFunction;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.NumericAggregationFunction;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.StringAggregationFunction;
-import com.github.TKnudsen.ComplexDataObject.data.features.Feature;
-import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.Parsers;
-import com.github.TKnudsen.ComplexDataObject.model.tools.StatisticsSupport;
 
 /**
  * Pure calculation class for creating aggregations. No threading concerns, just

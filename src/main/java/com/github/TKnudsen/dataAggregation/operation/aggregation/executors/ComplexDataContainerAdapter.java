@@ -4,9 +4,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService.DataContainerAdapter;
 import com.github.TKnudsen.ComplexDataObject.data.DataContainers;
 import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataContainer;
+import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService.DataContainerAdapter;
 
 /**
  * Adapter for ComplexDataContainer.

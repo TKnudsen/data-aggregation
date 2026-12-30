@@ -12,10 +12,10 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.logging.Logger;
 
-import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationCharacterization;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.github.TKnudsen.ComplexDataObject.model.io.json.ObjectMapperFactory;
+import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationCharacterization;
 
 /**
  * <p>

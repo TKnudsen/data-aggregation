@@ -9,13 +9,13 @@ import java.util.Objects;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
+import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataContainer;
+import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject;
+import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.IObjectParser;
 import com.github.TKnudsen.dataAggregation.data.aggregation.Aggregation;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.ComplexDataContainerAdapter;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationCharacterization;
-import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataContainer;
-import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject;
-import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.IObjectParser;
 
 /**
  * Computes {@link AggregationCharacterization}s for the attributes of a

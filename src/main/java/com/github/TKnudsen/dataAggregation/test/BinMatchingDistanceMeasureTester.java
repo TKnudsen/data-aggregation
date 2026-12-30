@@ -5,17 +5,17 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
+import com.github.TKnudsen.ComplexDataObject.data.features.FeatureType;
+import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeature;
+import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeatureContainer;
+import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeatureVector;
+import com.github.TKnudsen.ComplexDataObject.model.distanceMeasure.IDistanceMeasure;
 import com.github.TKnudsen.dataAggregation.data.aggregation.Aggregation;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.MixedDataFeatureContainerAdapter;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationCharacterization;
 import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.NumericAggregationFunction.PartitioningStrategyEnum;
 import com.github.TKnudsen.dataAggregation.operation.distanceMeasures.BinMatchingDistanceMeasure;
-import com.github.TKnudsen.ComplexDataObject.data.features.FeatureType;
-import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeature;
-import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeatureContainer;
-import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeatureVector;
-import com.github.TKnudsen.ComplexDataObject.model.distanceMeasure.IDistanceMeasure;
 
 /**
  * <p>

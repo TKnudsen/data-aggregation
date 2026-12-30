@@ -16,14 +16,14 @@ import java.util.concurrent.locks.ReentrantReadWriteLock;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-import com.github.TKnudsen.dataAggregation.control.events.AggregationBinCalculationChangeEvent;
-import com.github.TKnudsen.dataAggregation.control.events.BinChangeEvent;
-import com.github.TKnudsen.dataAggregation.data.bins.Bin;
-import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationFunction;
 import com.github.TKnudsen.ComplexDataObject.data.interfaces.IDObject;
 import com.github.TKnudsen.ComplexDataObject.data.interfaces.ISelfDescription;
 import com.github.TKnudsen.ComplexDataObject.model.tools.MathFunctions;
 import com.github.TKnudsen.ComplexDataObject.model.tools.StatisticsSupport;
+import com.github.TKnudsen.dataAggregation.control.events.AggregationBinCalculationChangeEvent;
+import com.github.TKnudsen.dataAggregation.control.events.BinChangeEvent;
+import com.github.TKnudsen.dataAggregation.data.bins.Bin;
+import com.github.TKnudsen.dataAggregation.operation.aggregation.functions.AggregationFunction;
 
 /**
  * <p>

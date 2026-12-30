@@ -5,6 +5,8 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.logging.Logger;
 
+import com.github.TKnudsen.ComplexDataObject.data.interfaces.IDObject;
+import com.github.TKnudsen.ComplexDataObject.model.tools.MathFunctions;
 import com.github.TKnudsen.dataAggregation.data.aggregation.Aggregation;
 import com.github.TKnudsen.dataAggregation.data.bins.Bin;
 import com.github.TKnudsen.dataAggregation.operation.contingencyTable.InterestingnessMeasure;
@@ -16,8 +18,6 @@ import com.github.TKnudsen.dataAggregation.operation.interestingness.MeasureStat
 import com.github.TKnudsen.dataAggregation.operation.interestingness.MutualInformationMeasure;
 import com.github.TKnudsen.dataAggregation.operation.interestingness.PhiCoefficientMeasure;
 import com.github.TKnudsen.dataAggregation.operation.interestingness.SignedPhiCoefficient;
-import com.github.TKnudsen.ComplexDataObject.data.interfaces.IDObject;
-import com.github.TKnudsen.ComplexDataObject.model.tools.MathFunctions;
 
 /**
  * Contingency Table for analyzing relationships between two aggregations.

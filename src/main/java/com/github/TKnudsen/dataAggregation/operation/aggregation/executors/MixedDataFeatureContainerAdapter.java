@@ -4,8 +4,8 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService.DataContainerAdapter;
 import com.github.TKnudsen.ComplexDataObject.data.features.mixedData.MixedDataFeatureContainer;
+import com.github.TKnudsen.dataAggregation.operation.aggregation.executors.AggregationCalculationExecutorService.DataContainerAdapter;
 
 /**
  * Adapter for MixedDataFeatureContainer.

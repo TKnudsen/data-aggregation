@@ -7,14 +7,14 @@ import java.util.List;
 import java.util.Map;
 import java.util.logging.Logger;
 
+import com.github.TKnudsen.ComplexDataObject.model.tools.StatisticsSupport;
+import com.github.TKnudsen.ComplexDataObject.model.transformations.normalization.LinearNormalizationFunction;
+import com.github.TKnudsen.ComplexDataObject.model.transformations.normalization.NormalizationFunction;
 import com.github.TKnudsen.dataAggregation.control.events.BinChangeEvent;
 import com.github.TKnudsen.dataAggregation.data.bins.Bin;
 import com.github.TKnudsen.dataAggregation.data.bins.Bins;
 import com.github.TKnudsen.dataAggregation.data.bins.NumbersBin;
 import com.github.TKnudsen.dataAggregation.operation.optimalBinning.BinSelection;
-import com.github.TKnudsen.ComplexDataObject.model.tools.StatisticsSupport;
-import com.github.TKnudsen.ComplexDataObject.model.transformations.normalization.LinearNormalizationFunction;
-import com.github.TKnudsen.ComplexDataObject.model.transformations.normalization.NormalizationFunction;
 
 /**
  * <p>
